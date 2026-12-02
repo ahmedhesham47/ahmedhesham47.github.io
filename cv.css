@@ -1,0 +1,78 @@
+.cv {
+  max-width: 58rem;
+  padding-block: clamp(2.8rem, 6vw, 5.5rem);
+}
+.cv h1 {
+  margin-block: 0.65rem;
+  font-size: clamp(3rem, 7.2vw, 5.25rem);
+}
+.cv-subtitle {
+  max-width: 53rem;
+  color: var(--green);
+  font-size: clamp(1.02rem, 1.8vw, 1.2rem);
+  font-weight: 600;
+  text-wrap: balance;
+}
+.cv-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.22rem 1.1rem;
+  margin-top: 0.75rem;
+  padding: 0;
+  list-style: none;
+  font-size: 0.89rem;
+}
+.cv-intro { max-width: 43rem; margin-top: 1.2rem; color: var(--body); }
+.cv-section { margin-top: 2.15rem; }
+.cv-section h2 {
+  margin-bottom: 0.8rem;
+  padding-bottom: 0.38rem;
+  border-bottom: 1px solid var(--rule);
+  font-size: clamp(1.68rem, 3.3vw, 2.7rem);
+}
+.cv-entries { display: grid; gap: 1.05rem; }
+.cv-entry {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 0.3rem 1rem;
+}
+.cv-entry h3 { font-size: 1.07rem; }
+.cv-entry p { grid-column: 1 / -1; color: var(--body); }
+.cv-entry .cv-date {
+  grid-column: 2;
+  grid-row: 1;
+  color: var(--muted);
+  font: 600 0.81rem/1.45 var(--mono);
+}
+.cv-bibliography { padding-left: 1.25rem; }
+.cv-bibliography li + li { margin-top: 0.54rem; }
+.cv-bibliography li::marker { color: var(--green); }
+
+@media (max-width: 540px) {
+  .cv-entry { grid-template-columns: 1fr; }
+  .cv-entry .cv-date { grid-column: 1; grid-row: 2; }
+}
+
+@page { size: letter; margin: 0.58in 0.69in; }
+
+@media print {
+  body { background: #fff; color: #172822; font-size: 10.5pt; line-height: 1.41; }
+  .site-header, .skip-link { display: none; }
+  .cv { width: auto; max-width: none; padding: 0; }
+  .cv .kicker { font-size: 8.5pt; }
+  .cv h1 { margin-block: 3pt 6pt; font-size: 35pt; }
+  .cv-subtitle { max-width: none; font-size: 10.5pt; }
+  .cv-links { gap: 0 12pt; margin-top: 6pt; font-size: 9.3pt; }
+  .cv-intro { margin-top: 11pt; }
+  .cv-section { margin-top: 15pt; }
+  .cv-section h2 { margin-bottom: 7pt; padding-bottom: 3pt; font-size: 19pt; break-after: avoid; }
+  .cv-entries { gap: 9pt; }
+  .cv-entry { grid-template-columns: minmax(0, 1fr) auto; gap: 2pt 10pt; break-inside: avoid; }
+  .cv-entry h3 { font-size: 10.6pt; }
+  .cv-entry .cv-date { grid-column: 2; grid-row: 1; font-size: 8.85pt; }
+  .cv-bibliography { padding-left: 12pt; }
+  .cv-bibliography li { break-inside: avoid; }
+  .cv-bibliography li + li { margin-top: 5pt; }
+  .cv-print-page { margin-top: 0; break-before: page; }
+}
