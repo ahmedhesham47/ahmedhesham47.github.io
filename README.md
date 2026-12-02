@@ -1,28 +1,22 @@
-# Ahmed Saadawy’s research portfolio
+# Ahmed Saadawy
 
-The site uses static HTML and CSS. Open `index.html` in a browser for a local preview.
+**PhD candidate in Molecular and Cellular Biosciences · University of Southern California**
 
-## Publish on GitHub Pages
+I’m a graduate research assistant in the Kuhn Lab at USC’s Convergent Science Institute in Cancer. I develop interpretable machine learning methods for liquid biopsy and use single-cell data from blood and bone marrow to study how multiple myeloma develops and progresses.
 
-1. Sign in to GitHub as `ahmedhesham47` and create the public repository `ahmedhesham47.github.io`. Add a README during creation if you plan to upload through the browser.
-2. Commit or upload the contents of this folder to the repository root on `main`. For browser upload, use **Add file → Upload files** and drag the extracted contents, including the `assets` directory and `.nojekyll`. [GitHub file upload instructions](https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository)
-3. In **Settings → Pages → Build and deployment**, choose **Deploy from a branch**, then **main** and **/(root)**. Save, then follow the Pages deployment in the repository’s **Actions** tab.
+[Research website](https://ahmedhesham47.github.io/) · [Curriculum vitae](https://ahmedhesham47.github.io/cv.html) · [Google Scholar](https://scholar.google.com/citations?user=8hyvGuUAAAAJ&hl=en)
 
-The site will appear at [ahmedhesham47.github.io](https://ahmedhesham47.github.io/) after deployment. [GitHub Pages setup](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site)
+## Research interests
 
-## Maintain the site
+- **Rare-cell detection.** Finding rare tumor cells in liquid biopsy images and characterizing the cells that accompany them.
+- **Single-cell phenotyping.** Using imaging mass cytometry as a reference to identify plasma cell and immune cell subtypes in routine fluorescence images.
+- **Myeloma progression.** Integrating imaging, genomics, and proteomics to study how precursor conditions progress to multiple myeloma and how risk varies across patients.
 
-- Edit the research summary, publications, experience, or contact links in `index.html`.
-- Edit `cv.html` to update the public CV. Print it to PDF with Letter paper and browser headers and footers disabled. Replace `assets/ahmed-saadawy-cv.pdf` with the refreshed copy.
-- The source CV and LinkedIn export are reference material. The public CV uses the USC email and lists published work.
+## Selected papers and code
 
-## Artwork
+- **OpenIMC** is an open-source platform I contributed to for analyzing single-cell and spatial proteomics data from imaging mass cytometry. [Paper](https://doi.org/10.1186/s12859-026-06547-4) · [Code](https://github.com/dean-tessone/OpenIMC)
+- **Integrative multi-omics pipeline for analysis of checkpoint blockade therapy** is my first-author study on identifying features associated with immunotherapy response across cancer types. [Paper](https://doi.org/10.1007/s13721-026-00821-4) · [Code](https://github.com/ComputationalBiologyLab/Integrative-Multi-omics-Pipeline-for-Analysis-of-Checkpoint-Blockade-Therapy)
 
-`assets/liquid-biopsy.jpg` is a conceptual illustration created with OpenAI’s built-in image generator.
+## Contact
 
-<details>
-<summary>Image prompt</summary>
-
-Create an original, square, photorealistic fluorescence-microscopy-inspired editorial illustration for a computational oncology researcher’s academic portfolio, evocative of rare-cell imaging in liquid biopsy. Full bleed, approximately square. A single luminous granular plasma-cell-like form, elliptical and asymmetric, slightly right of center and above the midline, with soft jade-green cytoplasm and a small pale amber off-center nucleus. A few much dimmer out-of-focus round cells and scattered tiny fluorescence specks at varying depths. Deep nearly black pine-green background (#102622), muted sage, cool forest greens, tiny warm chartreuse highlights. Feels like fine-grained fluorescence microscopy with restrained contrast, imperfect organic boundaries and a subtle optical falloff. An elegant quiet scientific journal image, richly textured and organic, clear focal point with dark negative space, free of distractions. This is conceptual artwork, not an image of an actual experiment. No text, labels, borders, measuring scales, watermarks, grids, graphics or UI. Avoid a cartoon look, bright cyan, flashy purple or saturated neon.
-
-</details>
+For research questions or collaboration inquiries, reach me at [saadawy@usc.edu](mailto:saadawy@usc.edu) or connect with me on [LinkedIn](https://www.linkedin.com/in/ahmed-saadawyy/).
